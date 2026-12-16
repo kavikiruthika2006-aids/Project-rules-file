@@ -1,6 +1,6 @@
 # Project-rules-file
 Internship
-# Task 19 – Project Rules File
+#  Project Rules File
 
 ## 📌 Project Overview
 
